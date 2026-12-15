@@ -26,7 +26,7 @@ type Engineer struct {
 
 var me = Engineer{
     Name:     "Rahmat Hidayat",
-    Location: "Bekasi, Indonesia",
+    Location: "Indonesia",
     Current: []string{
         "Full Stack Engineer @ YBM Brillian",
         "Owner @ Satukit",
